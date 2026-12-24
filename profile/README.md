@@ -28,6 +28,10 @@ Material práctico de los cursos que usan el laboratorio: guías paso a paso, ar
 
 `Tableros y control de motores` · `Neumática y electroneumática` · `PLC y PAC Allen-Bradley, Siemens, Schneider Electric` · `Control de movimiento` · `EtherNet/IP, OPC UA, Modbus, MQTT` · `SCADA y HMI` · `Gemelos digitales (NX MCD, Logix Emulate, Factory I/O)`
 
+### Software
+
+El software de los cursos se usa con su licencia: equipos del laboratorio, licencias institucionales o versiones gratuitas y de prueba oficiales. La [guía de software y licencias](https://github.com/Laboratorio-Automatizacion-UNAL/Servomecanismos/blob/main/guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md) indica la página oficial de cada programa. Los nombres de productos y marcas citados pertenecen a sus respectivos titulares.
+
 ### Contacto
 
 Coordinación: prof. Víctor Hugo Grisales Palacio · [vhgrisalesp@unal.edu.co](mailto:vhgrisalesp@unal.edu.co)<br>
