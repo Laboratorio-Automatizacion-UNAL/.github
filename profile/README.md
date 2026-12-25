@@ -32,6 +32,10 @@ Material práctico de los cursos que usan el laboratorio: guías paso a paso, ar
 
 El software de los cursos se usa con su licencia: equipos del laboratorio, licencias institucionales o versiones gratuitas y de prueba oficiales. La [guía de software y licencias](https://github.com/Laboratorio-Automatizacion-UNAL/Servomecanismos/blob/main/guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md) indica la página oficial de cada programa. Los nombres de productos y marcas citados pertenecen a sus respectivos titulares.
 
+### Créditos
+
+Los repositorios de LAB AUTO, el [sitio web](https://laboratorio-automatizacion-unal.github.io) y su simulador de PLC fueron diseñados y desarrollados por **Jorge Nicolás Garzón Acevedo**, estudiante de Ingeniería Mecatrónica y Monitor Becario Asistente Docente de Servomecanismos ([jngarzona@unal.edu.co](mailto:jngarzona@unal.edu.co) · [LinkedIn](https://www.linkedin.com/in/nicolas-garz%C3%B3n-acevedo/)), con la coordinación del prof. Víctor Hugo Grisales Palacio.
+
 ### Contacto
 
 Coordinación: prof. Víctor Hugo Grisales Palacio · [vhgrisalesp@unal.edu.co](mailto:vhgrisalesp@unal.edu.co)<br>
